@@ -9,7 +9,20 @@ PROCESSED_DIR = DATA_DIR / "processed"
 CLEAN_DIR = PROCESSED_DIR / "clean"
 QUARANTINE_DIR = PROCESSED_DIR / "quarantine"
 OUTPUT_DIR = PROCESSED_DIR / "metrics"
+DEMO_DIR = DATA_DIR / "demo"
+DEMO_RAW_DIR = DEMO_DIR / "raw"
+DEMO_CLEAN_DIR = DEMO_DIR / "clean"
+DEMO_OUTPUT_DIR = DEMO_DIR / "metrics"
 ZONE_LOOKUP_FILE = REFERENCE_DIR / "taxi_zone_lookup.csv"
+
+
+def normalize_data_mode(mode: str | None) -> str:
+    """Return a supported data mode, preserving full data as the default."""
+    normalized = (mode or "full").strip().lower()
+    if normalized not in {"full", "demo"}:
+        raise ValueError("FLEETSENSE_DATA_MODE must be 'full' or 'demo'.")
+    return normalized
+
 
 TLC_BASE_URL = "https://d37ci6vzurychx.cloudfront.net/trip-data"
 ZONE_LOOKUP_URL = "https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv"

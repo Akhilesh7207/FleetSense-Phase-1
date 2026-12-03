@@ -29,8 +29,9 @@ BASE_AGGREGATES = {
 }
 
 METRIC_COLUMNS = [
-    "trips", "revenue", "fare_revenue", "average_fare", "avg_duration_min",
-    "occupied_hours", "clock_hours", "utilisation_proxy",
+    "trips", "revenue", "fare_revenue", "inclusive_revenue", "exclusive_revenue",
+    "revenue_difference", "average_fare", "avg_duration_min", "occupied_hours",
+    "clock_hours", "utilisation_proxy",
 ]
 
 
@@ -163,6 +164,10 @@ def compute_metrics(
             coalesce(trips, 0)                                   AS trips,
             round(coalesce(revenue, 0), 2)                       AS revenue,
             round(coalesce(fare_revenue, 0), 2)                  AS fare_revenue,
+            round(coalesce(revenue, 0), 2)                       AS inclusive_revenue,
+            round(coalesce(fare_revenue, 0), 2)                  AS exclusive_revenue,
+            round(coalesce(revenue, 0) - coalesce(fare_revenue, 0), 2)
+                                                                 AS revenue_difference,
             round(revenue / nullif(trips, 0), 2)                 AS average_fare,
             round(total_duration_min / nullif(trips, 0), 2)      AS avg_duration_min,
             round(coalesce(total_duration_min, 0) / 60.0, 2)     AS occupied_hours,

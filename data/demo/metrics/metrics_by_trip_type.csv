@@ -1,0 +1,3 @@
+trip_type,trips,revenue,fare_revenue,inclusive_revenue,exclusive_revenue,revenue_difference,average_fare,avg_duration_min,occupied_hours,clock_hours,utilisation_proxy
+Business,107708,3339552.9,2310467.72,3339552.9,2310467.72,1029085.18,31.01,19.19,34448.86,1566,22.0
+Personal,344369,10418262.05,7436729.67,10418262.05,7436729.67,2981532.38,30.25,17.61,101057.11,7194,14.05

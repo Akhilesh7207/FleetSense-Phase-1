@@ -1,0 +1,1042 @@
+{
+  "clean_source_schemas": {
+    "2025-10.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2025-11.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2025-12.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2026-01.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2026-02.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2026-03.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2026-04.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2026-05.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      }
+    ],
+    "2026-06.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "request_source",
+        "type": "VARCHAR"
+      }
+    ],
+    "2026-07.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "request_source",
+        "type": "VARCHAR"
+      }
+    ],
+    "2026-08.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "request_source",
+        "type": "VARCHAR"
+      }
+    ],
+    "2026-09.parquet": [
+      {
+        "name": "VendorID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "tpep_pickup_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "tpep_dropoff_datetime",
+        "type": "TIMESTAMP"
+      },
+      {
+        "name": "passenger_count",
+        "type": "BIGINT"
+      },
+      {
+        "name": "trip_distance",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "RatecodeID",
+        "type": "BIGINT"
+      },
+      {
+        "name": "store_and_fwd_flag",
+        "type": "VARCHAR"
+      },
+      {
+        "name": "PULocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "DOLocationID",
+        "type": "INTEGER"
+      },
+      {
+        "name": "payment_type",
+        "type": "BIGINT"
+      },
+      {
+        "name": "fare_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "extra",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "mta_tax",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tip_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "tolls_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "improvement_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "total_amount",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "congestion_surcharge",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "Airport_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "cbd_congestion_fee",
+        "type": "DOUBLE"
+      },
+      {
+        "name": "request_source",
+        "type": "VARCHAR"
+      }
+    ]
+  },
+  "dataset": "FleetSense demo sample",
+  "duckdb_version": "2.0.1",
+  "pickup_date_count": 365,
+  "pickup_date_max": "2026-09-30",
+  "pickup_date_min": "2025-10-01",
+  "pickup_hour_count": 24,
+  "pickup_zone_count": 262,
+  "quarantine_parquet_included_in_deployment": false,
+  "quarantine_rows_by_reason": {
+    "DURATION_TOO_LONG": 160,
+    "NEGATIVE_AMOUNT": 9290,
+    "NON_POSITIVE_DURATION": 6155,
+    "PICKUP_OUTSIDE_FILE_MONTH": 15
+  },
+  "raw_data_included": false,
+  "reporting_period_end_exclusive": "2026-10-01",
+  "reporting_period_start": "2025-10-01",
+  "sample_percent": 1.0,
+  "sample_rows_by_month": {
+    "2025-10": 40645,
+    "2025-11": 37227,
+    "2025-12": 42084,
+    "2026-01": 36709,
+    "2026-02": 33300,
+    "2026-03": 39019,
+    "2026-04": 38248,
+    "2026-05": 40494,
+    "2026-06": 37735,
+    "2026-07": 34953,
+    "2026-08": 33147,
+    "2026-09": 38516
+  },
+  "sample_rows_by_trip_type": {
+    "Business": 107708,
+    "Personal": 344369
+  },
+  "sampling_method": "Deterministic DuckDB hash threshold per monthly file; quarantine sampling guarantees at least one sampled row per reason code present in each month.",
+  "seed": 20261203
+}
